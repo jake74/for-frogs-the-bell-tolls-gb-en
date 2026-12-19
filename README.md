@@ -41,6 +41,8 @@ The tools are coded in C#. You'll have to mess with Wine if you want them to run
     * Execute the bat file "Write.bat" by double clicking it.
 
 ## Changelog
+* 2026 December 20th: 1.1
+    * Adjusted text around Mandola potion event. One line was mistakenly replaced with the character "c" due to a failed copy and paste, one was an overflowed string, and one was the diary entry (changing the word "able-bodied" to "super-charged"). The first string change fixes an unskippable softlock, so make sure to use the latest version.
 * 2026 December 19th: 1.0
     * Initial release
 

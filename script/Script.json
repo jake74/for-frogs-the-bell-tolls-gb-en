@@ -1485,7 +1485,7 @@
                 "dialogue1_carved_000246": {
                   "text": {
                     "Original": "{03}{00}　　　　　　１２(Kanji)日(Katakana/Hiragana)め　　　　　　どくヘビに　かまれた。　　　　　おかげで　べんりなカラダになる。(Kanji)水(Katakana/Hiragana)に(Kanji)入(Katakana/Hiragana)れば　カエルに　(Kanji)変身(Katakana/Hiragana)。　　タマゴをたべて　ヘビに　(Kanji)変身(Katakana/Hiragana)。　「しあわせのかじつ」を　たべて　(Kanji)気(Katakana/Hiragana)ぜつすれば　(Kanji)人間(Katakana/Hiragana)にもどれる。　これで　ヘビ(Kanji)穴(Katakana/Hiragana)を　とおれるぞ！　(STOP)",
-                    "New": "\\LineBreakSkip/{03}{00}(Next)(Next)(Next)(Next)(Next)(Next)Day 12(Next)(Next)(Next)(Next)(Next)(Next)(Next)A snake bit me. Now I'm(Next)(Next)(Next)able-bodied. If I get wet, I(Next)(Next)become a frog. If I eat an(Next)(Next)egg, I become a snake. If I(Next)(Next)eat the Joy Fruit or faint, I(Next)turn into a human. Now to(Next)(Next)sneak into the Snakes' Den!(Next)(STOP)",
+                    "New": "\\LineBreakSkip/{03}{00}(Next)(Next)(Next)(Next)(Next)(Next)Day 12(Next)(Next)(Next)(Next)(Next)(Next)(Next)A snake bit me. Now I'm(Next)(Next)(Next)super-charged! If I get wet,(Next)I become a frog. If I eat an(Next)egg, I become a snake. If I(Next)(Next)eat a Joy Fruit or faint, I(Next)(Next)(Next)turn into a human. Now to(Next)(Next)sneak into the Snakes' Den!(Next)(STOP)",
                     "Comment": "",
                     "Menu": "Ch 12"
                   }
@@ -11633,7 +11633,7 @@
                 "dialogue2_carved_000534": {
                   "text": {
                     "Original": "{03}{01}(Flag){34}さすがは　リッチな(Kanji)王子(Katakana/Hiragana)じゃ！(LINE)まずは　お(Kanji)金(Katakana/Hiragana)を　いただいておくぞ。(LINE)コレが　「(Kanji)元(Katakana/Hiragana)にもどるクスリ」の(LINE)「さいご」の　ーつじゃ！(LINE)(Icon){0D}(SFX){2E}(Special){01}「さらにあやしいクスリ」　を(LINE)(Special){01}(Special){02}(LINE)よかったのぉ　「１(Kanji)人(Katakana/Hiragana)だけ」(LINE)(Kanji)元(Katakana/Hiragana)にもどれて・・・・　ふぉ　ふぉ　ふぉ！(LINE)ワシゃ、　このカネで　ひさしぶりに(LINE)「おんせん」にでも　(Kanji)行(Katakana/Hiragana)くとしよう・・・・(LINE)(Kanji)行(Katakana/Hiragana)くぞよ、　ポルナレフちゃん！(LINE)ふぉ　ふぉ　ふぉ！(STOP)",
-                    "New": "{03}{01}(Flag){34}Now that's what I expect from a wealthy prince such as yourself!(PAGE)And exact change, too!(PAGE)Well, here's the very last “Return-to-Normal” potion.(PAGE)(Icon){0D}(SFX){2E}(Special){01}You got the Weirder Potion!(PAGE)Remember, there's only enough for just one person! Hee hee!(PAGE)I'm going to spend this on a much-needed vacation.(PAGE)Polnareff! To Hop Hop Springs!(PAGE)These old bones need it!(STOP)",
+                    "New": "{03}{01}(Flag){34}Now that's what I expect from a wealthy prince such as yourself!(PAGE)And exact change, too!(PAGE)Well, here's the very last “Return-to-Normal” potion.(PAGE)(Icon){0D}(SFX){2E}(Special){01}You got the(LINE)(Special){01}Weirder Potion!(PAGE)Remember, there's only enough for just one person! Hee hee!(PAGE)I'm going to spend this on a much-needed vacation.(PAGE)Polnareff! To Hop Hop Springs!(PAGE)These old bones need it!(STOP)",
                     "Comment": "",
                     "Menu": "Ch 9"
                   }
@@ -11717,7 +11717,7 @@
                 "dialogue2_carved_000548": {
                   "text": {
                     "Original": "{03}{01}(Flag){35}・・・・・・・・・・・・・・・・(LINE)　(LINE)・・・・・・・・・・・・・・・・？(LINE)　(LINE)(Pause){10}・・・・もどらんではないか(SFX){2F}！？(Pause){00}(LINE)　(LINE)(Pause){10}・・・・マンドラの(Kanji)奴(Katakana/Hiragana)！(Pause){00}(LINE)１どならず　２どまでも・・・・(LINE)(Large)　　さしすおお(LINE)(Kanji)奴(Katakana/Hiragana)め　「おんせん」へ(Kanji)行(Katakana/Hiragana)く　とか(LINE)いっておったな・・・・　くそ[Em dash 1][Em dash 2][Em dash 3]っ！(STOP)",
-                    "New": "c",
+                    "New": "{03}{01}(Flag){35}…(PAGE)...?(PAGE)(Pause){10}It's not working(SFX){2F}?!(Pause){00}(PAGE)(Large)(SPACE)(SPACE)Graah!(LINE)Mandola!!(PAGE)You’ve fooled me not just once but twice!(PAGE)She said she was going to Hop Hop Springs… Curses!(STOP)",
                     "Comment": "",
                     "Menu": "Ch 9"
                   }
