@@ -70,6 +70,8 @@ The tools are coded in C#. You'll have to mess with Wine if you want them to run
     * Translation feedback
 * tobiasvl
     * VWF guidance
+* toruzz
+    * Font is taken from Toruzz's [Link's Awakening DX VWF version](https://romhack.ing/database/content/entry/mtNu5JQBNs8FWu0CWlcb/link-s-awakening-dx-vwf-version) hack.
 
 ### Beta Testers
 * masaru
