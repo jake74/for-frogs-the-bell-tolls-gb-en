@@ -1,0 +1,842 @@
+{
+  "spiroVersion": 3,
+  "files": {
+    "original": ".\\roms\\Kaeru no Tame ni Kane wa Naru (Japan).gb",
+    "new": ".\\roms\\Kaeru no Tame ni Kane wa Naru (NEW).gb"
+  },
+  "scripts": {
+    "scriptPath": ".\\script\\Script.json",
+    "original": true,
+    "comment": true,
+    "new": true,
+    "bytes": false,
+    "menu": true,
+    "proof": true
+  },
+  "misc": {
+    "blankOutTextDataAfterRead": true,
+    "blankOutByte": "0x62",
+    "getFileToWritePointerFromPointersField": false,
+    "includedPointerMetadata": true,
+	"lineBreakChar": "(LINE)"
+  },
+  "scriptManager": {
+    "writeScript": "./Write.bat",
+    "displayReplace": [
+      {
+        "find": "\\[LINE\\]|\\(LINE\\)|\\(PAGE\\)",
+        "replace": "\r\n"
+      },
+      {
+        "find": "\\(Id\\)",
+        "replace": "\r\n"
+      },
+      {
+        "find": "\\[STOP\\]",
+        "replace": ""
+      },
+      {
+        "find": "(\\(NAME\\)|\\[NAME\\])",
+        "replace": "Ninten"
+      },
+      {
+        "find": "\\[Parenth Right\\]",
+        "replace": "）"
+      },
+      {
+        "find": "\\[Parenth Left\\]",
+        "replace": "（"
+      },
+      {
+        "find": "\\(Next\\)",
+        "replace": "_"
+      },
+	  {
+        "find": "\\[Em dash 1\\]|\\[Em dash 2\\]|\\[Em dash 3\\]",
+        "replace": "ー"
+      },
+	  {
+        "find": "\\[Heart\\]",
+        "replace": "♥"
+      },
+      {
+        "find": "\\[.*?\\]",
+        "replace": "#"
+      },
+      {
+        "find": "\\{.*?\\}",
+        "replace": ""
+      },
+	  {
+        "find": "\\(.*?\\)",
+        "replace": ""
+      }
+    ]
+  },
+  "pointers": {
+    "read": {
+      "Dialogue1 (Carved)": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x70000"
+          ],
+          "pcDifference": "0",
+          "addressConversion": "none",
+          "entryNumber": "329",
+          "pointerType": "none",
+          "pointerLength": 0,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue1_carved",
+          "pointerGrouping": "single"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "mirrorBlankDictionaryEntries": false,
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Dialogue1": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x0001CB2E"
+          ],
+          "pcDifference": "+0x00070000",
+          "addressConversion": "none",
+          "entryNumber": "557",
+          "pointerType": "littleEndian",
+          "pointerLength": 2,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue1",
+          "pointerGrouping": "group"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "mirrorBlankDictionaryEntries": false,
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Dialogue2 (Carved)": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x00074000"
+          ],
+          "pcDifference": "0",
+          "addressConversion": "none",
+          "entryNumber": "333",
+          "pointerType": "none",
+          "pointerLength": 0,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue2_carved",
+          "pointerGrouping": "single"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "mirrorBlankDictionaryEntries": false,
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Dialogue2": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x0001CF88"
+          ],
+          "pcDifference": "+0x00074000",
+          "addressConversion": "none",
+          "entryNumber": "333",
+          "pointerType": "littleEndian",
+          "pointerLength": 2,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue2",
+          "pointerGrouping": "group"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Dialogue3 (Carved)": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x00078000"
+          ],
+          "pcDifference": "0",
+          "addressConversion": "none",
+          "entryNumber": "349",
+          "pointerType": "none",
+          "pointerLength": 0,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue3_carved",
+          "pointerGrouping": "single"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "mirrorBlankDictionaryEntries": false,
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Dialogue3": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x0001D222"
+          ],
+          "pcDifference": "+0x00078000",
+          "addressConversion": "none",
+          "entryNumber": "732",
+          "pointerType": "littleEndian",
+          "pointerLength": 2,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue3",
+          "pointerGrouping": "group"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Dialogue4 (Carved)": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x0007C000"
+          ],
+          "pcDifference": "0",
+          "addressConversion": "none",
+          "entryNumber": "337",
+          "pointerType": "none",
+          "pointerLength": 0,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue4_carved",
+          "pointerGrouping": "single"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+              "isMain": true,
+              "chrFile": ".\\tables\\CHR",
+              "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+              "chrFile": ".\\tables\\CHR_Kanji",
+              "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "mirrorBlankDictionaryEntries": false,
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Dialogue4": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x0001D7DA"
+          ],
+          "pcDifference": "+0x0007C000",
+          "addressConversion": "none",
+          "entryNumber": "711",
+          "pointerType": "littleEndian",
+          "pointerLength": 2,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue4",
+          "pointerGrouping": "group"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+              "chrFile": ".\\tables\\CHR_Kanji",
+              "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Intro": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x000B10D"
+          ],
+          "pcDifference": "+0x4000",
+          "addressConversion": "none",
+          "entryNumber": "15",
+          "pointerType": "custom",
+          "pointerLength": 3,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "intro",
+          "pointerGrouping": "singleEntryFixedSize",
+          "customPointerFormat": [
+            "21", "(B0)", "(B1)"
+          ],
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasLengthVar",
+		  "fixedSize": 16,
+          "renderType": "Dictionary",
+          "dictionaryInteractions": [
+            "CHR"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+              "isMain": true,
+              "chrFile": ".\\tables\\CHR_Intro"
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "none",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      },
+      "Title": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x0000B2C0",
+			"0x0000B2DE"
+          ],
+          "pcDifference": "+0x4000",
+          "addressConversion": "none",
+          "entryNumber": "1",
+          "pointerType": "custom",
+          "pointerLength": 3,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "intro",
+          "pointerGrouping": "singleEntryFixedSize",
+          "customPointerFormat": [
+            "21", "(B0)", "(B1)"
+          ],
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasLengthVar",
+		  "fixedSize": 5,
+          "renderType": "Dictionary",
+          "dictionaryInteractions": [
+            "CHR"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+			  "isMain": true,
+              "chrFile": ".\\tables\\CHR_Intro"
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "none",
+          "includeRedirects": true,
+          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceStrategy": "squishyText"
+        }
+      }
+    },
+    "write": {
+      "Dialogue1": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x00084000"
+          ],
+          "pcDifference": "-0x0000",
+          "addressConversion": "none",
+          "entryNumber": "557",
+          "pointerType": "frogGameTrans",
+          "pointerLength": 4,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue1",
+          "pointerGrouping": "group"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "mirrorBlankDictionaryEntries": false,
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true
+        }
+      },
+      "Dialogue2": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x00084000+0x8B4"
+          ],
+          "pcDifference": "-0x0000",
+          "addressConversion": "none",
+          "entryNumber": "333",
+          "pointerType": "frogGameTrans",
+          "pointerLength": 4,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue2",
+          "pointerGrouping": "group"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true
+        }
+      },
+      "Dialogue3": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x00084000+0x8B4+0x534"
+          ],
+          "pcDifference": "-0x0000",
+          "addressConversion": "none",
+          "entryNumber": "732",
+          "pointerType": "frogGameTrans",
+          "pointerLength": 4,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue3",
+          "pointerGrouping": "group"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true
+        }
+      },
+      "Dialogue4": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x00084000+0x8B4+0x534+0xB70"
+          ],
+          "pcDifference": "-0x0000",
+          "addressConversion": "none",
+          "entryNumber": "711",
+          "pointerType": "frogGameTrans",
+          "pointerLength": 4,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "dialogue4",
+          "pointerGrouping": "group"
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasDelimiter",
+          "delimiters": [
+            "(STOP)"
+          ],
+          "renderType": "KaettekitaMarioBrothersNagatanienWorldIntermission",
+          "dictionaryInteractions": [
+            "CHR",
+            "Dictionary",
+            "ControlCode"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+                "isMain": true,
+                "chrFile": ".\\tables\\CHR",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            },
+            "kanji": {
+                "chrFile": ".\\tables\\CHR_Kanji",
+                "dictionaryFile": ".\\tables\\Dictionary",
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "TokimekiMihoMessage",
+          "includeRedirects": true
+        }
+      },
+      "Intro": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x000B10D"
+          ],
+          "pcDifference": "+0x4000",
+          "addressConversion": "none",
+          "entryNumber": "15",
+          "pointerType": "custom",
+          "pointerLength": 3,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "intro",
+          "pointerGrouping": "singleEntryFixedSize",
+          "customPointerFormat": [
+            "21", "(B0)", "(B1)"
+          ],
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasLengthVar",
+		  "fixedSize": 16,
+          "renderType": "Dictionary",
+          "dictionaryInteractions": [
+            "CHR"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+              "isMain": true,
+              "chrFile": ".\\tables\\CHR_Intro"
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "none",
+          "includeRedirects": true
+        }
+      },
+      "Title": {
+        "file": "original",
+        "pointerFormat": {
+          "addresses": [
+            "0x0000B2C0",
+			"0x0000B2DE"
+          ],
+          "pcDifference": "+0x4000",
+          "addressConversion": "none",
+          "entryNumber": "1",
+          "pointerType": "custom",
+          "pointerLength": 3,
+          "placementStrategy": "inOrder",
+          "subentryKeyPrefix": "intro",
+          "pointerGrouping": "singleEntryFixedSize",
+          "customPointerFormat": [
+            "21", "(B0)", "(B1)"
+          ],
+        },
+        "renderFormat": {
+          "dialogueReadType": "hasLengthVar",
+		  "fixedSize": "0x9",
+          "renderType": "Dictionary",
+          "dictionaryInteractions": [
+            "CHR"
+          ],
+          "isDictionary": false,
+          "tables": {
+            "main": {
+			  "isMain": true,
+              "chrFile": ".\\tables\\CHR_Intro"
+            }
+          },
+          "pixelsPerLine": 136,
+          "autoLineBreak": "none",
+          "includeRedirects": true
+        }
+      }
+    }
+  },
+  "write": {
+    "writeableRange": {
+      "Dialogue 1 Range": {
+        "file": "new",
+        "startAddress": "0x90000",
+        "size": "0x4000"
+      },
+      "Dialogue 2 Range": {
+        "file": "new",
+        "startAddress": "0x94000",
+        "size": "0x4000"
+      },
+      "Dialogue 3 Range": {
+        "file": "new",
+        "startAddress": "0x98000",
+        "size": "0x4000"
+      },
+      "Dialogue 4 Range": {
+        "file": "new",
+        "startAddress": "0x9C000",
+        "size": "0x4000"
+      },
+      "Dialogue 5 Range (NEW)": {
+        "file": "new",
+        "startAddress": "0xF0000",
+        "size": "0x4000"
+      },
+      "Dialogue 6 Range (NEW)": {
+        "file": "new",
+        "startAddress": "0xF4000",
+        "size": "0x4000"
+      },
+      "Dialogue 7 Range (NEW)": {
+        "file": "new",
+        "startAddress": "0xF8000",
+        "size": "0x4000"
+      },
+      "Dialogue 8 Range (NEW)": {
+        "file": "new",
+        "startAddress": "0xFC000",
+        "size": "0x4000"
+      }
+    },
+    "writeRegion": [
+      {
+        "entryOwners": [
+          "Dialogue1",
+          "Dialogue1 (Carved)",
+          "Dialogue2",
+          "Dialogue2 (Carved)",
+          "Dialogue3",
+          "Dialogue3 (Carved)",
+          "Dialogue4",
+          "Dialogue4 (Carved)"
+        ],
+        "writeableAddressRanges": [
+          "Dialogue 1 Range",
+          "Dialogue 2 Range",
+          "Dialogue 3 Range",
+          "Dialogue 4 Range",
+		  "Dialogue 5 Range (NEW)",
+		  "Dialogue 6 Range (NEW)",
+		  "Dialogue 7 Range (NEW)",
+		  "Dialogue 8 Range (NEW)"
+        ]
+      }
+    ]
+  }
+}

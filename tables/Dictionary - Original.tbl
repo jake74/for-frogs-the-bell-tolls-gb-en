@@ -1,0 +1,15 @@
+F1=(Pause)<1>
+F2=(Animation)
+F3=(Katakana/Hiragana)<table:main>
+F4=(Kanji)<table:kanji>
+F5=(Option)<1>
+F6=(Icon)<1>
+F7=(Large)
+F8=(Music)<1>
+F9=(SFX)<1>
+FA=(Special)<1>
+FA80=(NAME)
+FB=(Redirect)<2>
+FC=(Flag)<1>
+FD=(LINE)
+FF=(STOP)

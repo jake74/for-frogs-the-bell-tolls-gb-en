@@ -1,0 +1,24 @@
+7E=(Next)
+
+90=(DIARY LINE 1)
+A0=(DIARY LINE 2)
+B0=(DIARY LINE 3)
+C0=(DIARY LINE 4)
+D0=(DIARY LINE 5)
+E0=(DIARY LINE 6)
+
+F1=(Pause)<1>
+F2=(Animation)
+F3=(PAGE)
+F4=(Kanji)<table:kanji>
+F5=(Option)<1>
+F6=(Icon)<1>
+F7=(Large)
+F8=(Music)<1>
+F9=(SFX)<1>
+FA=(Special)<1>
+FB=(Redirect)<2>
+FC=(Flag)<1>
+FD=(LINE)
+FE=(SPACE)
+FF=(STOP)

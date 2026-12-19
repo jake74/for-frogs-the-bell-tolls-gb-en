@@ -1,0 +1,77 @@
+[//]: <> (This readme is in the markdown format. Please preview in a markdown parser.)
+
+# For Frogs the Bell Tolls: English Version 1.0
+
+## About
+This is a translation patch for *Kaeru no Tame ni Kane wa Naru* for the Game Boy.
+
+## Folders
+
+* asm
+	* Contains the asm files which are to be compiled with armips
+* roms
+	* Use this to store your roms
+* script
+	* Contains the dump script in Script.json. It contains the Japanese script and the English translation.
+	* You can also store xlsx backups of the script here.
+* tables
+	* Contains table files
+		* Files prefixed with "CHR" specify byte to character mapping.
+		* Files prefixed with "Dictionary" specify dictionary mapping. A dictionary can be mapped to multiple character values.
+		* Files with "Length" let you specify how wide, in pixels, characters are. This affects `spiro.exe`'s autolinebreaking logic.
+* tools
+	* cyproAce
+		* A script editor 
+	* spiro
+		* Script dumper and inserter
+	* xkas
+		* Applies the assembly patches
+
+## Manual
+Check out the repo [for-frogs-the-bell-tolls-gb-en-manual](https://github.com/romh-acking/for-frogs-the-bell-tolls-gb-en-manual) for manual resources. It contains two versions of the manual: one with all the Japanese text blanked out and one that is typesetted. Much thanks to Akane_Akiyama from archive.org for providing the scans of the manual. Check out the original scans here:
+
+[https://archive.org/details/kaeru-no-tame-ni-kane-wa-naru-dmg-okj-gb-jp-manual-600-dpi](https://archive.org/details/kaeru-no-tame-ni-kane-wa-naru-dmg-okj-gb-jp-manual-600-dpi)
+
+## Instructions
+The tools are coded in C#. You'll have to mess with Wine if you want them to run in Linux. You'll also have to rewrite the bat files, which aren't complicated at all.
+
+* If you want to dump the script for whatever reason (the Japanese and English script are already included in this repository), you can dump it by executing the bat file "Dump.bat" by double clicking it.
+* To generate an NES rom file with the translation and patches included:
+    * Place "Kaeru no Tame ni Kane wa Naru (Japan).gb" in the roms folder.
+    * Execute the bat file "Write.bat" by double clicking it.
+
+## Changelog
+* 2026 December 19th: 1.0
+    * Initial release
+
+## Credits
+
+### Main Team
+* FCC
+    * ASM work
+    * Utilities
+    * Proofreader
+    * Manual
+* Eien Ni Hen
+    * Original translation
+* Geometrizer
+    * Proofreader
+* JuneforJosh
+    * Partial proofread
+* Her-saki
+    * Manual translation
+
+### Support
+* Lazarus
+    * Translation feedback
+* ButThouMust
+    * Translation feedback
+* Bunkai
+    * Translation feedback
+* tobiasvl
+    * VWF guidance
+
+### Beta Testers
+* masaru
+* missilelawnchair
+* blueskyrunner
