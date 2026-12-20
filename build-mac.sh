@@ -3,10 +3,14 @@
 #
 # One-time setup on a Mac (Homebrew):
 #   brew install rgbds dotnet cmake
-#   git clone --recursive https://github.com/Kingcom/armips.git /tmp/armips
-#   cmake -S /tmp/armips -B /tmp/armips/build -DCMAKE_BUILD_TYPE=Release
-#   cmake --build /tmp/armips/build && cp /tmp/armips/build/armips /usr/local/bin/
-# Optional, to also produce a .bps patch: install Flips (Floating IPS) as "flips" on your PATH.
+#   The asm needs armips with Game Boy support (the ".gb" directive), which is
+#   in Prof9's fork, not Kingcom's upstream armips:
+#   git clone --recursive -b gameboy https://github.com/Prof9/armips.git /tmp/armips-gb
+#   cmake -S /tmp/armips-gb -B /tmp/armips-gb/build -DCMAKE_BUILD_TYPE=Release
+#   cmake --build /tmp/armips-gb/build
+#   cp /tmp/armips-gb/build/armips ~/.local/bin/   (any folder on your PATH)
+# The .bps patch is made with Flips if "flips" is on your PATH, otherwise with
+# tools/bps.py (needs python3, which macOS provides).
 #
 # Usage: put "Kaeru no Tame ni Kane wa Naru (Japan).gb" in roms/, then run ./build-mac.sh
 
@@ -38,9 +42,11 @@ armips asm/main.asm
 echo "== Fixing header"
 rgbfix -p 62 -v "$newImage"
 
+echo "== Creating BPS patch"
 if command -v flips >/dev/null; then
-  echo "== Creating BPS patch"
   flips --create --bps "$baseImage" "$newImage" "$bpsPatch"
+else
+  python3 tools/bps.py create "$baseImage" "$newImage" "$bpsPatch"
 fi
 
 echo "Done: $newImage"
