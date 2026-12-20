@@ -26,6 +26,8 @@ This is a translation patch for *Kaeru no Tame ni Kane wa Naru* for the Game Boy
 		* Script dumper and inserter
 	* xkas
 		* Applies the assembly patches
+	* bps.py
+		* Creates and applies .bps patches (used by build-mac.sh when Flips isn't installed)
 
 ## Manual
 Check out the repo [for-frogs-the-bell-tolls-gb-en-manual](https://github.com/romh-acking/for-frogs-the-bell-tolls-gb-en-manual) for manual resources. It contains two versions of the manual: one with all the Japanese text blanked out and one that is typesetted. Much thanks to Akane_Akiyama from archive.org for providing the scans of the manual. Check out the original scans here:
@@ -39,8 +41,15 @@ The tools are coded in C#. You'll have to mess with Wine if you want them to run
 * To generate an NES rom file with the translation and patches included:
     * Place "Kaeru no Tame ni Kane wa Naru (Japan).gb" in the roms folder.
     * Execute the bat file "Write.bat" by double clicking it.
+* On Mac or Linux, use `build-mac.sh` instead of "Write.bat":
+    * Do the one-time setup listed at the top of the script: rgbds and .NET from Homebrew, plus armips built from the `gameboy` branch of [Prof9's fork](https://github.com/Prof9/armips) (upstream armips doesn't support the `.gb` directive).
+    * Place "Kaeru no Tame ni Kane wa Naru (Japan).gb" in the roms folder and run `./build-mac.sh`.
+    * It writes "Kaeru no Tame ni Kane wa Naru (NEW).gb" and a "Kaeru no Tame ni Kane wa Naru (English).bps" patch to the roms folder.
 
 ## Changelog
+* Fork changes (branch upright-u)
+    * The lowercase "u" is upright in both the dialogue (VWF) font and the 8x8 font used on the name entry screen and menus.
+    * Added a Mac/Linux build script.
 * 2026 December 20th: 1.1
     * Adjusted text around Mandola potion event. One line was mistakenly replaced with the character "c" due to a failed copy and paste, one was an overflowed string, and one was the diary entry (changing the word "able-bodied" to "super-charged"). The first string change fixes an unskippable softlock, so make sure to use the latest version.
 * 2026 December 19th: 1.0
