@@ -8,7 +8,7 @@
 // Remove metadata from script dump
 //                   "metadata": \{\r\n.*\r\n.*\r\n.*\r\n.*\r\n                  \},*\r\n
 
-.open ".\roms\Kaeru no Tame ni Kane wa Naru (NEW).gb",0
+.open "./roms/Kaeru no Tame ni Kane wa Naru (NEW).gb",0
 
 TextMusicBuffer			equ 0xC482
 TextSfxBuffer			equ 0xFBF0	// OLD: 0xc4a6
@@ -154,7 +154,7 @@ NumberDiff				equ 0x34
 	//----------------------------
 	.headersize 0x0
 	.org 0x0000354D
-		.loadtable ".\asm\tbl\CHR - New.tbl"
+		.loadtable "./asm/tbl/CHR - New.tbl"
 		.strn "____"
 
 ////////////////////////////////////
@@ -482,7 +482,7 @@ NumberDiff				equ 0x34
 		add a, 0x00
 	
 	.org 0x0000B7D7
-		.loadtable ".\asm\tbl\CHR - New.tbl"
+		.loadtable "./asm/tbl/CHR - New.tbl"
 		.strn "ABCDEFGHIJKLMNO"
 		.strn "PQRSTUVWXYZ    "
 		.strn "abcdefghijklmno"
@@ -520,7 +520,7 @@ NumberDiff				equ 0x34
 	// Name printing: Tilemap
 	//----------------------------	
 	.org 0x4F520
-	.loadtable ".\asm\tbl\CHR - New.tbl"
+	.loadtable "./asm/tbl/CHR - New.tbl"
 	
 	.strn "                    "
 	.strn " ",0x50,0x51,0x52,0x53,0x54,0x55,0x56,0x57,0x58,0x59,0x5A,0x5B,0x5C,0x5D,"     "
@@ -551,7 +551,7 @@ NumberDiff				equ 0x34
 	// セラワェ王子　日Xちょう
 	//　どうしますか？
 	
-	.loadtable ".\asm\tbl\CHR - Short - New.tbl"
+	.loadtable "./asm/tbl/CHR - Short - New.tbl"
 	.org 0x0000E208
 		.headersize -0x00008000
 		DiaryDiary:
@@ -1102,7 +1102,7 @@ NumberDiff				equ 0x34
 	// Dialogue: Adjust indent character
 	//----------------------------
 	.org 0x0000DF36
-	.loadtable ".\asm\tbl\CHR - Short - New.tbl"
+	.loadtable "./asm/tbl/CHR - Short - New.tbl"
 		.strn "###",0xFF
 		
 	//----------------------------
@@ -1185,7 +1185,7 @@ NumberDiff				equ 0x34
 	//----------------------------
 	.headersize 0x0
 		.org 0x0000E01A
-		.incbin ".\asm\gfx\dialogue box tilemap.bin"
+		.incbin "./asm/gfx/dialogue box tilemap.bin"
 
 		.org 0x0000DBF0
 		  ld a, 0x5B
@@ -1204,7 +1204,7 @@ NumberDiff				equ 0x34
 	.headersize 0x0
 		.org 0x0000DF31
 			.headersize 0x00004D31-0x0000CD31
-			.loadtable ".\asm\tbl\CHR - Short - New.tbl"
+			.loadtable "./asm/tbl/CHR - Short - New.tbl"
 			db YesNoText&0xFF,YesNoText>>8&0xFF
 
 	//----------------------------
@@ -1213,7 +1213,7 @@ NumberDiff				equ 0x34
 	.headersize 0x0
 		.org 0x0000DF33
 			.headersize 0x00004D3B-0x0000CD3B
-			.loadtable ".\asm\tbl\CHR - Short - New.tbl"
+			.loadtable "./asm/tbl/CHR - Short - New.tbl"
 			db NewsBulletinText&0xFF,NewsBulletinText>>8&0xFF
 
 	//----------------------------
@@ -1273,7 +1273,7 @@ NumberDiff				equ 0x34
 	
 	.headersize 0x0
 	.org 0x0004c520
-		.incbin ".\roms\Kaeru no Tame ni Kane wa Naru (NEW).gb",0x0004c540,0x000000A0
+		.incbin "./roms/Kaeru no Tame ni Kane wa Naru (NEW).gb",0x0004c540,0x000000A0
 		.fill 0x20
 
 	//----------------------------
@@ -1281,7 +1281,7 @@ NumberDiff				equ 0x34
 	//----------------------------
 	.headersize 0x0
 	.org 0x4d770
-		.incbin ".\asm\gfx\title.chr"
+		.incbin "./asm/gfx/title.chr"
 
 	//----------------------------
 	// Title screen tilemap: remove part of title screen tilemap 
@@ -1295,9 +1295,9 @@ NumberDiff				equ 0x34
 	// Font: CHR
 	//----------------------------
 	.org 0x50000
-		.incbin ".\asm\gfx\font 1.chr"
+		.incbin "./asm/gfx/font 1.chr"
 	.org 0x0051800
-		.incbin ".\asm\gfx\font 2.chr"
+		.incbin "./asm/gfx/font 2.chr"
 		
 ////////////////////////////////////
 // Bank 2C
@@ -1311,7 +1311,7 @@ NumberDiff				equ 0x34
 	//----------------------------
 
 	VWFFont:
-		.incbin ".\asm\gfx\vwf font.chr"
+		.incbin "./asm/gfx/vwf font.chr"
 
 	VWFWidths:
 
@@ -2251,7 +2251,7 @@ NumberDiff				equ 0x34
 		.strn "                    #########"
 
 	TitleText:
-	    .loadtable ".\asm\tbl\CHR - Short - New.tbl"
+	    .loadtable "./asm/tbl/CHR - Short - New.tbl"
 		.strn "New Game#Continue"
 	
 	IntroBlank:

@@ -1,11 +1,11 @@
 {
   "spiroVersion": 3,
   "files": {
-    "original": ".\\roms\\Kaeru no Tame ni Kane wa Naru (Japan).gb",
-    "new": ".\\roms\\Kaeru no Tame ni Kane wa Naru (NEW).gb"
+    "original": "./roms/Kaeru no Tame ni Kane wa Naru (Japan).gb",
+    "new": "./roms/Kaeru no Tame ni Kane wa Naru (NEW).gb"
   },
   "scripts": {
-    "scriptPath": ".\\script\\Script.json",
+    "scriptPath": "./script/Script.json",
     "original": true,
     "comment": true,
     "new": true,
@@ -105,19 +105,19 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "mirrorBlankDictionaryEntries": false,
           "pixelsPerLine": 136,
           "autoLineBreak": "TokimekiMihoMessage",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -151,19 +151,19 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "mirrorBlankDictionaryEntries": false,
           "pixelsPerLine": 136,
           "autoLineBreak": "TokimekiMihoMessage",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -197,19 +197,19 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "mirrorBlankDictionaryEntries": false,
           "pixelsPerLine": 136,
           "autoLineBreak": "TokimekiMihoMessage",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -243,18 +243,18 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "pixelsPerLine": 136,
           "autoLineBreak": "TokimekiMihoMessage",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -288,19 +288,19 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "mirrorBlankDictionaryEntries": false,
           "pixelsPerLine": 136,
           "autoLineBreak": "TokimekiMihoMessage",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -334,18 +334,18 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "pixelsPerLine": 136,
           "autoLineBreak": "TokimekiMihoMessage",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -379,19 +379,19 @@
           "tables": {
             "main": {
               "isMain": true,
-              "chrFile": ".\\tables\\CHR",
-              "dictionaryFile": ".\\tables\\Dictionary",
+              "chrFile": "./tables/CHR",
+              "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-              "chrFile": ".\\tables\\CHR_Kanji",
-              "dictionaryFile": ".\\tables\\Dictionary",
+              "chrFile": "./tables/CHR_Kanji",
+              "dictionaryFile": "./tables/Dictionary",
             }
           },
           "mirrorBlankDictionaryEntries": false,
           "pixelsPerLine": 136,
           "autoLineBreak": "TokimekiMihoMessage",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -425,18 +425,18 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-              "chrFile": ".\\tables\\CHR_Kanji",
-              "dictionaryFile": ".\\tables\\Dictionary",
+              "chrFile": "./tables/CHR_Kanji",
+              "dictionaryFile": "./tables/Dictionary",
             }
           },
           "pixelsPerLine": 136,
           "autoLineBreak": "TokimekiMihoMessage",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -469,13 +469,13 @@
           "tables": {
             "main": {
               "isMain": true,
-              "chrFile": ".\\tables\\CHR_Intro"
+              "chrFile": "./tables/CHR_Intro"
             }
           },
           "pixelsPerLine": 136,
           "autoLineBreak": "none",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       },
@@ -509,13 +509,13 @@
           "tables": {
             "main": {
 			  "isMain": true,
-              "chrFile": ".\\tables\\CHR_Intro"
+              "chrFile": "./tables/CHR_Intro"
             }
           },
           "pixelsPerLine": 136,
           "autoLineBreak": "none",
           "includeRedirects": true,
-          "findAndReplaceFile": ".\\tables\\FindAndReplace",
+          "findAndReplaceFile": "./tables/FindAndReplace",
           "findAndReplaceStrategy": "squishyText"
         }
       }
@@ -551,12 +551,12 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "mirrorBlankDictionaryEntries": false,
@@ -595,12 +595,12 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "pixelsPerLine": 136,
@@ -638,12 +638,12 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "pixelsPerLine": 136,
@@ -681,12 +681,12 @@
           "tables": {
             "main": {
                 "isMain": true,
-                "chrFile": ".\\tables\\CHR",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR",
+                "dictionaryFile": "./tables/Dictionary",
             },
             "kanji": {
-                "chrFile": ".\\tables\\CHR_Kanji",
-                "dictionaryFile": ".\\tables\\Dictionary",
+                "chrFile": "./tables/CHR_Kanji",
+                "dictionaryFile": "./tables/Dictionary",
             }
           },
           "pixelsPerLine": 136,
@@ -723,7 +723,7 @@
           "tables": {
             "main": {
               "isMain": true,
-              "chrFile": ".\\tables\\CHR_Intro"
+              "chrFile": "./tables/CHR_Intro"
             }
           },
           "pixelsPerLine": 136,
@@ -761,7 +761,7 @@
           "tables": {
             "main": {
 			  "isMain": true,
-              "chrFile": ".\\tables\\CHR_Intro"
+              "chrFile": "./tables/CHR_Intro"
             }
           },
           "pixelsPerLine": 136,

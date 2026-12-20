@@ -1,6 +1,6 @@
 .gb
 
-.open ".\roms\Kaeru no Tame ni Kane wa Naru (NEW).gb",0
+.open "./roms/Kaeru no Tame ni Kane wa Naru (NEW).gb",0
 
 //////////////////
 // Expand rom
